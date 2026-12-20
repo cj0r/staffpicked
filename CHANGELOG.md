@@ -2,6 +2,11 @@
 
 Every release of StaffPicked, newest first. Versions follow [semantic versioning](https://semver.org): a new major version means a config or setting has to change by hand.
 
+## 1.1.5 (2026-12-20)
+
+- Updated the bundled Lucide icon library from 1.72.0 to 1.94.0.
+- The Docker image uses the `python:3.15-alpine3.25` base.
+
 ## 1.1.4 (2026-11-12)
 
 - Updated the bundled Lucide icon library from 0.469.0 to 1.72.0. The GitHub icon in the footer is now an inline SVG, because Lucide no longer includes brand icons.
